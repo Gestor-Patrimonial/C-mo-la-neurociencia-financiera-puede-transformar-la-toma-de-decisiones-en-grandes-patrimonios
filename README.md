@@ -1,0 +1,1 @@
+# C-mo-la-neurociencia-financiera-puede-transformar-la-toma-de-decisiones-en-grandes-patrimonios
